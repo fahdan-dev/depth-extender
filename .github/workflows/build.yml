@@ -25,8 +25,19 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Install Android platform and build tools
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Verify Android platform and build tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          platform="$ANDROID_HOME/platforms/android-35/android.jar"
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          if [[ ! -f "$platform" || ! -x "$tools/aapt" || ! -x "$tools/zipalign" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_HOME" \
+              "platforms;android-35" "build-tools;35.0.0"
+          fi
+          test -f "$platform"
+          test -x "$tools/aapt"
+          test -x "$tools/zipalign"
       - name: Run tests, lint and assemble the unsigned release
         run: >-
           ./gradlew --no-daemon --dependency-verification strict
