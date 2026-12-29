@@ -1,6 +1,14 @@
 # Compatibility
 
-**One verified profile** · `v1.0.0-experimental` · lock screen preview only
+## General prerequisites
+
+Depth Extender needs HyperOS on Android 16 (SDK 36), a working lock screen depth control, a segmentation engine that eventually returns usable foregrounds and a compatible editor. The framework must provide libxposed API 102 and support owner-only scope for `com.miui.aod`.
+
+## Single verified profile
+
+**Only the maintainer's Redmi 13 was tested**, using lock screen previews. This APK checks the codename, firmware and editor identity at runtime. Other devices may install the APK successfully and still see the original timeout. A different codename, firmware string or editor fingerprint prevents activation.
+
+For another device, open a **Device compatibility request** under Issues. Include the build, editor digest and redacted timing evidence if available. Keep the module disabled on unsupported builds. Do not upload the editor APK, device identifiers or photos.
 
 | Component | Trial configuration | How it affects compatibility |
 |---|---|---|

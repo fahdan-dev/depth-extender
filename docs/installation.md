@@ -2,6 +2,10 @@
 
 Read the [compatibility matrix](compatibility.md) before installation. This prerelease runs in a privileged process. An incompatible hook can affect editor or lock screen stability. Prepare a way to reach Vector Manager or owner app settings and know your root framework's documented recovery procedure. ADB access can disappear during startup or a network change.
 
+## Check compatibility first
+
+Review the [general prerequisites](compatibility.md#general-prerequisites), then check the [single verified profile](compatibility.md#single-verified-profile). Testing covered only the maintainer's Redmi 13. The current APK skips activation when the codename, firmware or editor fingerprint differs.
+
 ## Verify the release
 
 Choose `Depth-Extender-1.0.0-experimental.apk` and its `.sha256` sidecar under **Releases → v1.0.0-experimental**. The Actions artifact is an unsigned build for inspection.

@@ -7,6 +7,10 @@
 - To verify installation, look for **Depth Extender** in **Android Settings → Apps → Installed applications** under the owner profile. The exact menu name can vary.
 - To enable it, open **Vector Manager → Modules → Depth Extender** and select only `com.miui.aod` for owner user 0. Follow the [installation guide](installation.md#install-and-enable) to start a fresh editor process.
 
+## Can I use it on another device?
+
+Only the maintainer's Redmi 13 was tested. This APK checks the codename, firmware and editor fingerprint before extending a wait. A different profile keeps the stock behavior. See the [compatibility guide](compatibility.md) for prerequisites and how to request support for another device.
+
 ## How do I know it is working?
 
 Installation and activation are separate checks. A new, uncached still can trigger the longer wait in the supported editor. The [troubleshooting guide](troubleshooting.md) explains how to recognize the activation message and diagnose missing results.

@@ -16,18 +16,28 @@ On the tested Redmi 13, built-in wallpapers placed the foreground over the clock
 
 Depth Extender gives the editor's existing background worker **up to 30 seconds** for a matching still photo. A ready result returns immediately. The module does not accelerate AI inference, edit system APKs, replace the engine or change authorization checks.
 
-## Download and installation
+## General prerequisites
 
-> [!NOTE]
-> **No launcher icon is expected.** Depth Extender is a headless Vector module. The APK declares no launcher activity, so no icon appears on the home screen or in the app drawer. There is no standalone settings screen and nothing to launch manually. Verify installation in **Android Settings → Apps → Installed applications**, then enable the module and choose its scope in **Vector Manager**. [Frequently asked questions](docs/faq.md)
+- Xiaomi HyperOS on Android 16 (SDK 36), with the lock screen depth control available.
+- A working foreground segmentation engine and a compatible lock screen editor. This module helps when a valid result arrives late.
+- A working libxposed API 102 framework with owner-only scope for `com.miui.aod`. Vector is the framework tested here.
 
-| Requirement | Verified value |
+### Single verified profile
+
+**This APK was tested only on the maintainer's Redmi 13.** The general prerequisites alone are insufficient for activation. Version `1.0.0-experimental` checks the device codename, firmware and editor fingerprint at runtime. On a different codename, firmware or editor build it leaves the original behavior unchanged. See [compatibility](docs/compatibility.md) to propose another profile.
+
+| Component | Tested configuration |
 |---|---|
 | Device | Redmi 13 · `moon` · Indonesia |
 | System | HyperOS `OS3.0.304.0.WNTIDXM` · Android 16 · SDK 36 |
 | Editor | `com.miui.aod` · code `22328011` · [exact APK fingerprint](docs/compatibility.md#editor-identity) |
 | Framework | Vector 2.2 build 3080 · libxposed API 102 |
 | Scope | Owner user 0 · `com.miui.aod` only |
+
+## Download and installation
+
+> [!NOTE]
+> **No launcher icon is expected.** Depth Extender is a headless Vector module. The APK declares no launcher activity, so no icon appears on the home screen or in the app drawer. There is no standalone settings screen and nothing to launch manually. Verify installation in **Android Settings → Apps → Installed applications**, then enable the module and choose its scope in **Vector Manager**. [Frequently asked questions](docs/faq.md)
 
 1. Open the repository's **Releases** page. Choose `v1.0.0-experimental` and verify the signed APK against the digest below.
 2. Install the APK in the owner profile. Open Vector Manager and select **Depth Extender**.
