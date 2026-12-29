@@ -37,10 +37,13 @@ Check for owner 0, `moon`, `OS3.0.304.0.WNTIDXM` and SDK 36. Confirm the active 
 
 ## Install and enable
 
+> [!NOTE]
+> **No launcher icon is expected.** Depth Extender is a headless Vector module. The APK declares no launcher activity, so no icon appears on the home screen or in the app drawer. There is no standalone settings screen and nothing to launch manually. Verify installation in **Android Settings → Apps → Installed applications**, then enable the module and choose its scope in **Vector Manager**. [Where to find the module](faq.md)
+
 1. With Vector 2.2 build 3080 already functioning, install the verified release for the owner. For a fresh installation use `adb install --user 0 Depth-Extender-1.0.0-experimental.apk`.
 2. Confirm `adb shell pm list packages --user 0 dev.depth.extender` returns the package. Check other existing profiles using their actual user IDs. Keep the module exclusive to user 0.
 3. In **Vector Manager → Modules → Depth Extender**, confirm the single target **`com.miui.aod` for owner 0**. If the UI requires a toggle before editing scope, keep the editor closed during setup. Leave Android Framework, System UI, Gallery, Themes, launcher, AI services and all other profiles outside the scope. Stop if the manager cannot express this scope.
-4. Enable Depth Extender. Vector scopes by package. Inside that package the module requires exactly `com.miui.aod:keyguardeditor`. No launcher icon is expected.
+4. Enable Depth Extender. Vector scopes by package. Inside that package the module requires exactly `com.miui.aod:keyguardeditor`.
 5. Exit any open editor with **Cancel**. Check `adb shell pidof com.miui.aod:keyguardeditor` and allow the old process to end naturally. Open the lock screen editor through Settings and check for a new PID. Reopening the same PID can retain the old hook state. Avoid force-stopping shared system components.
 6. Preview a known preset and then a new local still. Wait up to 30 seconds for the worker plus normal UI overhead. Look for foreground overlap and check the controls. Cancel and discard the preview. [Detailed test plan](testing.md)
 

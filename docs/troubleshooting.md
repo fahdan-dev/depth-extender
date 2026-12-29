@@ -1,5 +1,12 @@
 # Troubleshooting
 
+> [!NOTE]
+> **No launcher icon is expected.** Depth Extender is a headless Vector module. The APK declares no launcher activity, so no icon appears on the home screen or in the app drawer. There is no standalone settings screen and nothing to launch manually. Verify installation in **Android Settings → Apps → Installed applications**, then enable the module and choose its scope in **Vector Manager**.
+
+If the module appears in Android Settings, the missing icon alone is no reason to reinstall it. If it is missing from Vector Manager, check that Settings and Vector are both showing the owner profile. Look for `dev.depth.extender` in the [owner installation check](installation.md#install-and-enable). [Frequently asked questions](faq.md)
+
+## Diagnose a preview
+
 Start with a fresh editor process and a new photo. With a verified ADB target, capture the module tag before opening the editor.
 
 ```sh

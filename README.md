@@ -16,7 +16,10 @@ On the tested Redmi 13, built-in wallpapers placed the foreground over the clock
 
 Depth Extender gives the editor's existing background worker **up to 30 seconds** for a matching still photo. A ready result returns immediately. The module does not accelerate AI inference, edit system APKs, replace the engine or change authorization checks.
 
-## Start here
+## Download and installation
+
+> [!NOTE]
+> **No launcher icon is expected.** Depth Extender is a headless Vector module. The APK declares no launcher activity, so no icon appears on the home screen or in the app drawer. There is no standalone settings screen and nothing to launch manually. Verify installation in **Android Settings → Apps → Installed applications**, then enable the module and choose its scope in **Vector Manager**. [Frequently asked questions](docs/faq.md)
 
 | Requirement | Verified value |
 |---|---|
@@ -27,7 +30,7 @@ Depth Extender gives the editor's existing background worker **up to 30 seconds*
 | Scope | Owner user 0 · `com.miui.aod` only |
 
 1. Open the repository's **Releases** page. Choose `v1.0.0-experimental` and verify the signed APK against the digest below.
-2. Install the APK in the owner profile. Open Vector Manager and select **Depth Extender**. The module has no launcher activity.
+2. Install the APK in the owner profile. Open Vector Manager and select **Depth Extender**.
 3. Confirm the only target is `com.miui.aod` for user 0. Enable the module. If the manager cannot isolate that target, stop.
 4. Open a fresh lock screen editor process. Preview a known preset, then a new still with a distinct foreground. Allow up to 30 seconds for the worker. Exit with **Cancel** and discard the preview.
 
