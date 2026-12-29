@@ -1,0 +1,32 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'dev.depth.extender'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'dev.depth.extender'
+        minSdk 35
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0-experimental'
+    }
+    buildTypes {
+        release { minifyEnabled false; debuggable false }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions { unitTests.returnDefaultValues = false }
+}
+
+def api = file('libs/libxposed-api-102.0.0.jar')
+if (java.security.MessageDigest.getInstance('SHA-256').digest(api.bytes).encodeHex().toString()
+        != 'a515dd7a53cd7a47c05e101dff77d61acb3091a97b20a885b9ea3494412db985') {
+    throw new GradleException('Unexpected libxposed compile-only API')
+}
+dependencies {
+    compileOnly files(api)
+    testImplementation 'junit:junit:4.13.2'
+}

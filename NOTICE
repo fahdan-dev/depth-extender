@@ -1,0 +1,7 @@
+Depth Extender
+Copyright 2026 zuki
+
+This distribution includes the Gradle Wrapper, copyright the original Gradle
+authors, and compile-time interfaces from libxposed, copyright the libxposed
+contributors. Both are provided under the Apache License, Version 2.0.
+See THIRD-PARTY.md for versions and upstream sources.

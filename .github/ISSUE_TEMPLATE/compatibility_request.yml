@@ -1,0 +1,101 @@
+name: Device compatibility request
+description: Propose one specific device, firmware and editor build for review.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Keep photos, APKs, private identifiers and full logs out of the report.
+        Follow SECURITY.md for security concerns. Use "unknown" for unavailable details.
+  - type: textarea
+    id: details
+    attributes:
+      label: Evidence for a candidate profile
+      description: Describe how you confirmed that a usable foreground arrives after the timeout. Leave the module disabled on unsupported builds.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model and codename
+      description: Omit serial numbers and account identifiers.
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware build and region
+      description: Include the full HyperOS incremental version.
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version and SDK
+      description: Specify the OS version and SDK level.
+    validations:
+      required: true
+  - type: input
+    id: editor
+    attributes:
+      label: Editor version and version code
+      description: Use the active com.miui.aod build.
+    validations:
+      required: true
+  - type: input
+    id: digest
+    attributes:
+      label: Active editor APK SHA-256
+      description: Provide the digest only. Do not attach the APK.
+    validations:
+      required: true
+  - type: input
+    id: vector
+    attributes:
+      label: Vector version and build
+      description: Mention API level if known.
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Depth Extender version
+      description: If uninstalled, say which version you considered.
+    validations:
+      required: true
+  - type: textarea
+    id: preset
+    attributes:
+      label: Built-in wallpaper behavior
+      description: Include overlap and responsiveness or state that it was untested.
+    validations:
+      required: false
+  - type: textarea
+    id: custom
+    attributes:
+      label: Custom still behavior
+      description: Mention the visible outcome, any clock warning and whether this was a cache hit.
+    validations:
+      required: false
+  - type: input
+    id: duration
+    attributes:
+      label: Processing duration
+      description: Identify each timing as worker wait, service time or end-to-end.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted relevant messages
+      description: Include only the relevant lines. Remove names, paths, identifiers, credentials, addresses and timestamps.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy review
+      options:
+        - label: I removed personal data, connection information and sensitive files.
+          required: true

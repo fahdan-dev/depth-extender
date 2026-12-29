@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Depth Extender</string>
+    <string name="description">Experimental 30-second foreground wait for supported custom lock screen photos. Owner only.</string>
+</resources>
