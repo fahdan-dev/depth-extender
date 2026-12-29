@@ -1,6 +1,6 @@
 # Test methods and results
 
-**Scope** · [One Redmi 13 profile](compatibility.md) · prerelease `1.0.0-experimental` · preview only
+**Scope** · One [Redmi 13 profile](compatibility.md) · prerelease `1.0.0-experimental` · preview only
 
 The question was whether the editor could use a foreground that arrived after its six-second deadline. We kept the existing engine and clock style, tested a known preset, then selected custom stills with visible foreground subjects. We correlated handler events, service output, worker timings, editor callbacks and visual checks. All published times are relative durations.
 
