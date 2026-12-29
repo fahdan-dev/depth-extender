@@ -1,13 +1,13 @@
 # Third-party software
 
-The [Apache License 2.0](LICENSE) covers original Depth Extender code. The upstream components below retain their own copyrights. See [NOTICE](NOTICE).
+The [MIT License](LICENSE) covers original Depth Extender code. The upstream components below retain their own copyrights. See [NOTICE](NOTICE).
 
 ## Redistributed build inputs
 
 | Component | Provenance and use | License |
 |---|---|---|
 | libxposed API 102.0.0 | [libxposed contributors](https://github.com/libxposed/api). Unmodified `classes.jar` extracted from the [Maven Central AAR](https://repo.maven.apache.org/maven2/io/github/libxposed/api/102.0.0/api-102.0.0.aar), used only for Java compilation. | [Apache-2.0](app/libs/LICENSE.txt) |
-| Gradle Wrapper 8.11.1 | [Gradle authors](https://docs.gradle.org/8.11.1/userguide/gradle_wrapper.html). Original wrapper JAR, script headers and embedded license retained. | [Apache-2.0](LICENSE) |
+| Gradle Wrapper 8.11.1 | [Gradle authors](https://docs.gradle.org/8.11.1/userguide/gradle_wrapper.html). Original wrapper JAR, script headers and embedded license retained. | [Apache-2.0](app/libs/LICENSE.txt) |
 
 The full libxposed AAR declares `minCompileSdk=37`. The original project consumes only its Java interface JAR with Android 35 stubs. The installed framework supplies the classes at runtime. This approach was checked on the documented Vector build. The AAR and API implementation are absent from the release APK.
 

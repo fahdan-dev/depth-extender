@@ -3,7 +3,7 @@
 [![Status: experimental](https://img.shields.io/badge/status-experimental-b45309)](CHANGELOG.md)
 [![Android 16](https://img.shields.io/badge/Android-16-18794e)](docs/compatibility.md)
 [![Vector API 102](https://img.shields.io/badge/Vector-API%20102-4051b5)](docs/implementation.md)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-374151)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-374151)](LICENSE)
 
 Extends the foreground segmentation timeout in Xiaomi HyperOS lock screen editor, allowing slower devices to finish processing custom depth wallpapers.
 
@@ -120,4 +120,4 @@ Maintained by **zuki**. Thanks to [libxposed](https://github.com/libxposed/api),
 
 Depth Extender is an independent community project. Xiaomi and the upstream projects have no affiliation with it and provide no endorsement. Their names identify the tested software and hardware.
 
-[Apache License 2.0](LICENSE) · [Third-party notices](THIRD-PARTY.md)
+[MIT License](LICENSE) · [Third-party notices](THIRD-PARTY.md)
